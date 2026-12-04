@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What is Web Authentication</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Web Authentication</h1>
+        <nav>
+            <a href="index.html">What Is Web Authentication?</a><br>
+            <a href="why.html">Why Is It Important?</a><br>
+            <a href="how.html">How Is It Used?</a><br>
+            <a href="sources.html">Sources</a>
+        </nav>
+    </header>
+
+        <main>
+            <h2>What is Web Authentication?</h2>
+            
+
+            <p>Web Authentication, also known as WebAuthn, is a standard that defines 
+               an application programming interface (API). The purpose of web authentication 
+               is to securely authenticate users when they're using an application or website.
+               WebAuthn uses public key credentials. When given consent by the user, an authenticator 
+               will create these public-key credentials. Credentials created for a website can only be used 
+               for that registered website. </p>
+
+            <p>The two main processes of web authentication are registration and authentication.
+                During the registration process, the authenticator will create a public-key credential that is
+                associated with the user's account on the website. The authentication process uses those credentials to prove
+                the user is who they say they are. The method navigator.credentials.create() is used during registration to make a credential.
+                The method navigator.credentials.get() is used during authentication to verify the user using the registered credentials.</p>
+
+            <p>The job of the authenticator is to create and protect public-key credentials. The two different kinds of authenticators used are called platform
+                authenticators and roaming authenticators. When using a platform authenticator, you don't need another external device
+                because it's implemented into the device that you're using. Roaming authenticators are not implemented on the device you're using
+                and an external device is required. Methods such as Near Field Communications (NFC) and USB are used to access roaming authenticators.</p>
+
+            
+        </main>
+        
+        
+        <footer>
+            <p>&copy; 2026 Maddie Morgan. All rights reserved.</p>
+        </footer>
+
+    
+</body>
+</html>
