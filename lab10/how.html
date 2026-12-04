@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Web Authentication Is Used</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Web Authentication</h1>
+        <nav>
+            <a href="index.html">What Is Web Authentication?</a><br>
+            <a href="why.html">Why Is It Important?</a><br>
+            <a href="how.html">How Is It Used?</a><br>
+            <a href="sources.html">Sources</a>
+        </nav>
+    </header>
+
+        <main>
+            <h2>How Is Web Authentication Used?</h2>
+            
+
+            <p>WebAuthn can be used to register a device as an authenticator.
+                First, the user would have to sign into a website. This account can already 
+                exist or the user can create a new account. The user is prompted 
+                to register the device. When the user gives permission, they will need to provide
+                an authorization method such as biometric information or a PIN. </p>
+
+            <p>After registering the device, the user can log into the same website using the device
+                they registered as the authenticator. If the user wants to authenticate using their laptop, 
+                they can sign into the website on the laptop and pair it with their phone
+                using Bluetooth. Once both devices are paired, the browser will ask the user to complete
+                the authentication process on their phone. Then, the user will provide verification using 
+                a PIN or biometrics after receiving a notification. After the user verifies successfully, they can access
+                their account.</p>
+
+            <p>Web developers use JavaScript to access the Web Authentication API. Developers use the navigator.credentials.create()
+                method to create a new public key credential during the registration process. Then they use the navigator.credentials.get()
+                method during the authentication process to request those credentials as proof of identity when the user signs in. 
+                The server stores and uses the public key credential to check if the authentication response is valid.</p>
+            
+        </main>
+        
+        
+        <footer>
+            <p>&copy; 2026 Maddie Morgan. All rights reserved.</p>
+        </footer>
+
+    
+</body>
+</html>
